@@ -1,139 +1,121 @@
-# Formal Light Pro — 纯白正式风格主题 for Typora 0.11.18
+# Formal Light Pro — Pure White Formal Theme for Typora 0.11.18 / 纯白正式风格主题
+
+A **pure-white light formal theme** for Typora 0.11.18. White background `#FFFFFF` with pure black text, elegant Optima + Songti SC font pairing, soft blue accents and calm green links for restrained visual hierarchy. Designed for résumés, formal documents, and business writing.
 
 一个适配 Typora 0.11.18 的**纯白浅色正式风格**主题。纯白底色 `#FFFFFF` 搭配纯黑文字，采用 Optima + 宋体（Songti SC）优雅字体组合，柔和浅蓝强调色与沉稳绿色链接形成克制的层次感。专为简历、正式文档、商务写作场景设计。
 
 ---
 
-## 预览
+## Preview / 预览
 
-- 底色：纯白 `#FFFFFF`，极致干净
-- 字体：英文 Optima（人文主义无衬线）+ 中文宋体，优雅正式
-- 强调色：柔和浅蓝 `#7090C8`，白底上清晰可见不刺眼
-- 链接色：沉稳绿色 `#3A8850`，与白底黑字形成清晰层次
-- 代码块：微弱灰色底色 `#F5F5F5`，与正文柔和区分
-- 表格：极浅边框 `#E0E0E0`，表头微弱区分
+- Background / 底色：pure white / 纯白 `#FFFFFF`, ultra-clean / 极致干净
+- Fonts / 字体：English / 英文 Optima (humanist sans-serif / 人文主义无衬线) + Chinese / 中文 宋体, elegant and formal / 优雅正式
+- Accent / 强调色：soft blue / 柔和浅蓝 `#7090C8`, clear on white but not harsh / 白底上清晰不刺眼
+- Links / 链接色：deep green / 深绿色 `#3A8850`, strong contrast on white / 白底上对比清晰
+- Code blocks / 代码块：light grey background / 浅灰底色 `#F5F5F5`, soft separation / 与正文柔和区分
+- Tables / 表格：minimal borders / 极浅边框 `#E0E0E0`, subtle header distinction / 表头微弱区分
 
 ---
 
-## 安装步骤
+## Installation / 安装步骤
 
-### 1. 找到 Typora 主题文件夹
+### 1. Find the Typora theme folder / 找到 Typora 主题文件夹
 
-Typora 0.11.18 的主题文件夹路径：
-
-| 系统 | 路径 |
+| System / 系统 | Path / 路径 |
 |------|------|
-| **macOS** | 打开 Typora → 菜单栏 **Typora** → **偏好设置…** → **外观** → 点击 **打开主题文件夹** |
-| **Windows** | 打开 Typora → **文件** → **偏好设置** → **外观** → 点击 **打开主题文件夹** |
-| **Linux** | 打开 Typora → **偏好设置** → **外观** → 点击 **打开主题文件夹** |
+| **macOS** | Typora → **Preferences…** → **Appearance** → **Open Theme Folder** |
+| **Windows** | Typora → **File** → **Preferences** → **Appearance** → **Open Theme Folder** |
+| **Linux** | Typora → **Preferences** → **Appearance** → **Open Theme Folder** |
 
-点击按钮后会弹出一个文件夹窗口，这个就是 Typora 的主题目录。
-
-> 如果你找不到这个按钮，也可以手动定位：
-> - **macOS**: `~/.config/Typora/themes/` 或 `/Users/你的用户名/.config/Typora/themes/`
-> - **Windows**: `C:\Users\你的用户名\AppData\Roaming\Typora\themes\`
+> Manual paths / 手动定位：
+> - **macOS**: `~/.config/Typora/themes/`
+> - **Windows**: `C:\Users\<user>\AppData\Roaming\Typora\themes\`
 > - **Linux**: `~/.config/Typora/themes/`
 
-### 2. 放入主题文件
-
-将以下两个文件复制到主题文件夹中：
+### 2. Copy theme files / 放入主题文件
 
 ```
-formal-light-pro.css        ← 主样式文件
-formal-light-pro.meta.json  ← 主题配置文件
+formal-light-pro.css        ← main stylesheet / 主样式文件
+formal-light-pro.meta.json  ← theme metadata / 主题配置文件
 ```
 
-### 3. 重启 Typora
+### 3. Restart Typora / 重启 Typora
 
-完全退出 Typora（macOS: `Cmd+Q`，Windows: 右键任务栏图标退出），然后重新打开。
+Quit completely / 完全退出（macOS: `Cmd+Q`, Windows: right-click tray icon → exit）, then reopen / 重新打开.
 
-### 4. 切换主题
+### 4. Activate theme / 切换主题
 
-打开 Typora → 菜单栏 **主题** → 在下拉列表中选中 **Formal Light Pro**。
+Typora → menu bar / 菜单栏 **Themes / 主题** → select **Formal Light Pro** from the dropdown / 在下拉列表中选中 **Formal Light Pro**.
 
 ---
 
-## 文件说明
+## Files / 文件说明
 
-| 文件 | 作用 |
+| File / 文件 | Purpose / 作用 |
 |------|------|
-| `formal-light-pro.css` | 核心样式表，包含全部颜色、字体、排版定义 |
-| `formal-light-pro.meta.json` | 主题元数据，供 Typora 识别和展示主题信息 |
+| `formal-light-pro.css` | Core stylesheet — colors, fonts, layout definitions / 核心样式表 |
+| `formal-light-pro.meta.json` | Theme metadata for Typora / 主题元数据 |
 
 ---
 
-## 自定义修改指南
+## Customization / 自定义修改指南
 
-打开 `formal-light-pro.css`，搜索以下标签即可快速定位到对应配置区域：
+Open `formal-light-pro.css` and search for the following tags / 搜索以下标签快速定位：
 
-| 搜索标签 | 可修改内容 |
+| Tag / 搜索标签 | What you can modify / 可修改内容 |
 |----------|------------|
-| `[COLORS]` | 所有颜色变量：底色、文字色、强调色、代码块色、链接色等 |
-| `[FONTS]` | 字体栈：英文 Optima / 中文宋体的字体组合 |
-| `[LAYOUT]` | 写作区宽度、内边距、行高、字号 |
-| `[CODE]` | 行内代码和围栏代码块的背景色、边框、圆角、内边距 |
-| `[TABLE]` | 表格边框颜色、表头底色、斑马纹、单元格内边距 |
-| `[QUOTE]` | 引用块左边框颜色、背景色、圆角 |
-| `[HEADINGS]` | 各层级标题的字号、颜色、间距 |
-| `[LINK]` | 链接文字颜色和悬浮态颜色 |
-| `[SIDEBAR]` | 侧边栏/文件树的背景色、文字色、悬浮和激活状态 |
+| `[COLORS]` | All color variables / 所有颜色变量 |
+| `[FONTS]` | Font stack / 字体栈 |
+| `[LAYOUT]` | Width, padding, line-height, font-size / 宽度、内边距、行高、字号 |
+| `[CODE]` | Inline & fenced code block styles / 代码块样式 |
+| `[TABLE]` | Table borders, header, stripes, padding / 表格样式 |
+| `[QUOTE]` | Blockquote border, background, radius / 引用块样式 |
+| `[HEADINGS]` | Heading sizes, colors, spacing / 标题样式 |
+| `[LINK]` | Link colors and hover state / 链接样式 |
+| `[SIDEBAR]` | Sidebar/file-tree colors and states / 侧边栏样式 |
 
-### 常见微调示例
+### Quick tweaks / 常见微调
 
-**1. 调整底色**
-
-搜 `[COLORS]`，修改底色变量：
+**1. Background / 调整底色** — search / 搜 `[COLORS]`:
 ```css
---bg-color: #FFFFFF;   /* 改成 #FAFAFA 稍微柔和，或 #F5F0EB 暖白 */
+--bg-color: #FFFFFF;   /* try / 可改成 #FAFAFA or / 或 #F5F0EB (warm white / 暖白) */
 ```
 
-**2. 更换字体**
-
-搜 `[FONTS]`，修改字体栈。默认英文 Optima + 中文宋体：
-
+**2. Font / 更换字体** — search / 搜 `[FONTS]`:
 ```css
 --body-font: "Optima", "Songti SC", "宋体", serif;
 ```
+> Recommended formal fonts / 推荐正式字体：Palatino, Georgia, Garamond, 思源宋体 / Noto Serif CJK
 
-> **推荐正式风格字体**（如果你安装了的话可以替换）：
-> - **Palatino** — 经典衬线，书籍正文首选
-> - **Georgia** — 屏幕阅读优化的衬线体
-> - **Garamond** — 古典优雅衬线
-> - **思源宋体 / Noto Serif CJK** — 开源中文宋体
->
-> 将你喜欢的字体名放到字体栈**最前面**即可。
-
-**3. 调整正文字号**
-
-搜 `[LAYOUT]` 区域，修改：
+**3. Font size / 调整字号** — search / 搜 `[LAYOUT]`:
 ```css
---base-font-size: 15px;  /* 改大或改小 */
+--base-font-size: 15px;
 ```
 
-**4. 调整行高**
-
-在同一区域修改：
+**4. Line height / 调整行高** — same area / 同一区域:
 ```css
---base-line-height: 1.8;  /* 改小更紧凑，改大更松散 */
+--base-line-height: 1.8;
 ```
 
 ---
 
-## 配色理念
+## Design Philosophy / 配色理念
 
-纯白底色 `#FFFFFF` 搭配纯黑主文字，延续 Formal Dark Pro 的视觉语言体系。不同内容区块之间仅以 2%~10% 的微弱暗度差异区分，保持整体干净统一。强调使用柔和的浅蓝色（`#7090C8`），比暗色版更明亮以保证白底可读性；链接使用沉稳绿色系（`#3A8850`），比暗色版加深以保证白底对比度。
+Pure white `#FFFFFF` with pure black text, continuing the visual language of Formal Dark Pro. Content blocks are distinguished by 2%–10% darkness differences. Accents use a brighter soft blue (`#7090C8`) for readability on white; links use a deeper green (`#3A8850`) for sufficient contrast.
 
----
-
-## 兼容性
-
-- 最低支持版本：Typora **0.11.18**
-- 完全兼容 Typora 1.x 各版本
-- 跨平台：macOS / Windows / Linux 均可使用
-- 所有 CSS 特性均为 CSS3 标准，不依赖实验性功能
+纯白底色 `#FFFFFF` 搭配纯黑主文字，延续 Formal Dark Pro 的视觉语言体系。不同内容区块之间仅以 2%~10% 的微弱暗度差异区分。强调使用更明亮的柔和浅蓝色（`#7090C8`）保证白底可读性；链接使用更深绿色（`#3A8850`）保证白底对比度。
 
 ---
 
-## 许可证
+## Compatibility / 兼容性
 
-MIT License — 自由使用、修改、分发。
+- Minimum / 最低支持版本：Typora **0.11.18**
+- Fully compatible with Typora 1.x / 完全兼容 Typora 1.x
+- Cross-platform / 跨平台：macOS / Windows / Linux
+- All CSS is CSS3 standard / 所有 CSS 均为 CSS3 标准
+
+---
+
+## License / 许可证
+
+MIT License — free to use, modify, and distribute. / 自由使用、修改、分发。
